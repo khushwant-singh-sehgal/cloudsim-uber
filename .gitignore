@@ -1,0 +1,29 @@
+# Maven
+target/
+dependency-reduced-pom.xml
+*.jar
+*.war
+*.ear
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CloudSim outputs
+results/*.txt
+!results/README_DATA.md
+!results/DATA_SUMMARY_FOR_PROFESSOR.txt
+
