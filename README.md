@@ -220,6 +220,6 @@ This project is for academic purposes as part of the Big Data and Cloud Computin
 
 ---
 
-**Last Updated:** January 20, 2025  
+**Last Updated:** November 20, 2025  
 **Version:** 1.0.0 (Initial Setup)
 
